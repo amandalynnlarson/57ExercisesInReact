@@ -1,12 +1,36 @@
+import { BrowserRouter, Routes, Route, Link } from 'react-router-dom'
+import Exercise01 from './pages/Exercise01'
 
-import './App.css'
+const exercises = [
+  { number: '01', title: 'Saying Hello' },
+]
+
+function Home() {
+  return (
+    <div>
+      <h1>Welcome!</h1>
+      <h2>57 Exercises — React + TypeScript</h2>
+      <ul>
+        {exercises.map((ex) => (
+          <li key={ex.number}>
+            <Link to={`/exercise/${ex.number}`}>
+              {ex.number} — {ex.title}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )
+}
 
 function App() {
   return (
-    <>
-      <h1>Welcome</h1>
-      <p>This is a React app built with Vite and TypeScript and implements the 57 Exercises for Programmers from Brian P. Hogan.</p>
-    </>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/exercise/01" element={<Exercise01 />} />
+      </Routes>
+    </BrowserRouter>
   )
 }
 
