@@ -16,3 +16,6 @@ Structured practice building React components and TypeScript patterns progressiv
 ## Exercises
 | # | Exercise | Concepts |
 |---|----------|----------|
+| 01 | Saying Hello | React state, forms, event handling |
+| 02 | Second Exercise | Exercise scaffolding |
+

@@ -1,8 +1,9 @@
 import { BrowserRouter, Routes, Route, Link } from 'react-router-dom'
-import Exercise01 from './pages/Exercise01'
+import ExercisePage from './pages/ExercisePage'
 
 const exercises = [
   { number: '01', title: 'Saying Hello' },
+  { number: '02', title: 'Second Exercise' },
 ]
 
 function Home() {
@@ -28,7 +29,7 @@ function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/exercise/01" element={<Exercise01 />} />
+        <Route path="/exercise/:exerciseId" element={<ExercisePage />} />
       </Routes>
     </BrowserRouter>
   )
