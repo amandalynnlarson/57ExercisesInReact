@@ -4,6 +4,7 @@ import ExercisePage from './pages/ExercisePage'
 const exercises = [
   { number: '01', title: 'Saying Hello' },
   { number: '02', title: 'Second Exercise' },
+  { number: '03', title: 'Printing Quotes' },
 ]
 
 function Home() {
