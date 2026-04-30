@@ -16,6 +16,8 @@ Structured practice building React components and TypeScript patterns progressiv
 ## Exercises
 | # | Exercise | Concepts |
 |---|----------|----------|
-| 01 | Saying Hello | React state, forms, event handling |
-| 02 | Second Exercise | Exercise scaffolding |
+| 01 | [Saying Hello](src/pages/exercise-01/README.md) | React state, forms, event handling |
+| 02 | [Counting Characters](src/pages/exercise-02/README.md) | React state, forms, event handling |
+| 03 | [Printing Quotes](src/pages/exercise-03/README.md) | React state, multiple form sumbissions, formatting outputs |
+| 04 | [Mad Lib](src/pages/exercise-04/README.md) | React state, multiple form sumbissions, formatting outputs |
 
