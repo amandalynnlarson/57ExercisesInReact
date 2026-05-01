@@ -1,4 +1,4 @@
-# Exercise 03 — Mad Lib
+# Exercise 04 — Mad Lib
 This exercise builds a mad lib story by asking for inputs and returning a short story.
 
 ## Goal

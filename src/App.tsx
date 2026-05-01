@@ -6,6 +6,7 @@ const exercises = [
   { number: '02', title: 'Second Exercise' },
   { number: '03', title: 'Printing Quotes' },
   { number: '04', title: 'Mad Lib' },
+  { number: '05', title: 'Simple Math' },
 ]
 
 function Home() {
