@@ -5,6 +5,7 @@ import Exercise02 from './exercise-02'
 import Exercise03 from './exercise-03'
 import Exercise04 from './exercise-04'
 import Exercise05 from './exercise-05'
+import Exercise06 from './exercise-06'
 
 const exerciseComponents: Record<string, React.ComponentType> = {
   '01': Exercise01,
@@ -12,6 +13,7 @@ const exerciseComponents: Record<string, React.ComponentType> = {
   '03': Exercise03,
   '04': Exercise04,
   '05': Exercise05,
+  '06': Exercise06,
 }
 
 function ExercisePage() {
